@@ -1,0 +1,18 @@
+# Build
+**/target/
+**/node_modules/
+**/dist/
+
+# Base H2 locale
+**/data/
+
+# Environnement
+.env
+*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
